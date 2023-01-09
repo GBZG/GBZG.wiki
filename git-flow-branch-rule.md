@@ -6,7 +6,7 @@ main - dev - feature ...
 - 별도의 release 브랜치는 사용하지 않는다.
 
 
-### branch 종류와 설명
+### 🤙 branch 종류와 설명
 - main : 제품으로 출시될 수 있는 브랜치, 배포 Release(Prod) 버전의 소스가 들어있는 branch
 기본적으로 github 저장소를 생성하면 있는 branch이다. 배포이력을 관리하기 위한 용도로 사용한다.
 - dev : 다음 출시 버전을 개발하는 브랜치, 개발버전의 소스가 들어있는 branch
@@ -29,7 +29,7 @@ ex) feature/1-init-project, feature/2-build-gradle-script-write
 단어 축약을 지양한다.
 
 
-### reference
+### 🤙 reference
 https://github.com/DeveloperAcademy-POSTECH/MacC-GetARock/wiki/1%EF%B8%8F%E2%83%A3%C2%A0Git-branch-%EC%A0%84%EB%9E%B5
 https://techblog.woowahan.com/2553
 https://iamcho2.github.io/2021/03/22/branch-rule-git-flow
