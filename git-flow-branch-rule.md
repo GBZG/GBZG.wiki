@@ -31,5 +31,7 @@ ex) feature/1-init-project, feature/2-build-gradle-script-write
 
 ### 🤙 reference
 https://github.com/DeveloperAcademy-POSTECH/MacC-GetARock/wiki/1%EF%B8%8F%E2%83%A3%C2%A0Git-branch-%EC%A0%84%EB%9E%B5
+
 https://techblog.woowahan.com/2553
+
 https://iamcho2.github.io/2021/03/22/branch-rule-git-flow
