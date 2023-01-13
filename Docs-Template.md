@@ -21,14 +21,6 @@
 
 # ISSUE
 
----
-name: "✨ Add Feature"
-about: Suggest an idea for this project
-title: "[Feat] "
-labels: enhancement
-assignees: ''
-
----
 
 ## 💡 동기
 <!-- 이슈에 대한 내용을 설명해주세요. -->
@@ -42,15 +34,6 @@ assignees: ''
 -
 
 # BUG REPORT
-
----
-name: "\U0001F41E Bug Report"
-about: Create a report to help us improve
-title: "[BUG]"
-labels: bug
-assignees: ''
-
----
 
 ## 🐞 버그 설명
 | 문제 발생 일시 |  발생 위치  | 발생 조건 |
